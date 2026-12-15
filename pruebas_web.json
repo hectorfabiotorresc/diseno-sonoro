@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-15T17:28:50.511Z",
- "total": 55,
+ "fecha": "2026-12-15T20:30:40.459Z",
+ "total": 56,
  "fallos": 0,
  "pruebas": [
   {
@@ -506,6 +506,29 @@
    "porque": {
     "es": "Nadie debería fallar una cuenta por el teclado.",
     "en": "Nobody should fail a calculation because of the keyboard."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Interfaz, privacidad e informes",
+    "en": "Interface, privacy and reports"
+   },
+   "titulo": {
+    "es": "Un video no se calla a sí mismo",
+    "en": "A video does not silence itself"
+   },
+   "que": {
+    "es": "Al reproducir un video se pausan los demás, pero no ese. Antes se pausaba y se reanudaba sin fin.",
+    "en": "Playing a video pauses the others, but not that one. It used to pause and resume forever."
+   },
+   "referencia": {
+    "es": "Dos reproductores simulados que cuentan sus pausas.",
+    "en": "Two simulated players that count their pauses."
+   },
+   "porque": {
+    "es": "Con el error, el video no avanzaba.",
+    "en": "With the bug, the video did not advance."
    },
    "ok": true
   },
