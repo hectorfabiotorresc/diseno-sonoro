@@ -1,0 +1,1272 @@
+{
+ "fecha": "2026-12-15T17:28:50.511Z",
+ "total": 55,
+ "fallos": 0,
+ "pruebas": [
+  {
+   "grupo": {
+    "es": "Contenido del curso",
+    "en": "Course content"
+   },
+   "titulo": {
+    "es": "Dieciséis semanas y 288 horas",
+    "en": "Sixteen weeks and 288 hours"
+   },
+   "que": {
+    "es": "La ruta tiene 16 semanas, cada módulo suma 144 horas y el total es 64 + 80 + 144 = 288.",
+    "en": "The route has 16 weeks, each module adds up to 144 hours and the total is 64 + 80 + 144 = 288."
+   },
+   "referencia": {
+    "es": "Seis créditos de 48 horas (Programa académico).",
+    "en": "Six credits of 48 hours (Academic program)."
+   },
+   "porque": {
+    "es": "Si las horas no cuadran, el estudiante trabaja más de lo que se le reconoce.",
+    "en": "If the hours do not add up, students work more than they are credited for."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Contenido del curso",
+    "en": "Course content"
+   },
+   "titulo": {
+    "es": "La web y el plan dicen lo mismo",
+    "en": "The site and the plan say the same"
+   },
+   "que": {
+    "es": "Las horas, las actividades y los campos de cada semana coinciden con el plan del programa, y todo tiene traducción.",
+    "en": "Each week's hours, activities and fields match the program plan, and everything is translated."
+   },
+   "referencia": {
+    "es": "01_Programa_academico/fuente/semanas.json, importado sin reescribir.",
+    "en": "01_Programa_academico/fuente/semanas.json, imported without rewriting."
+   },
+   "porque": {
+    "es": "Dos versiones de un plan terminan contradiciéndose.",
+    "en": "Two versions of a plan end up contradicting each other."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Contenido del curso",
+    "en": "Course content"
+   },
+   "titulo": {
+    "es": "Las entregas suman cien",
+    "en": "Deliveries add up to one hundred"
+   },
+   "que": {
+    "es": "Los pesos son 15, 20, 15, 20 y 30, y los criterios de cada rúbrica suman 100.",
+    "en": "Weights are 15, 20, 15, 20 and 30, and each rubric's criteria add up to 100."
+   },
+   "referencia": {
+    "es": "Programa académico, capítulo 10.",
+    "en": "Academic program, chapter 10."
+   },
+   "porque": {
+    "es": "De esa suma sale la nota de una persona.",
+    "en": "Someone's mark comes out of that sum."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Contenido del curso",
+    "en": "Course content"
+   },
+   "titulo": {
+    "es": "La nota de la rúbrica",
+    "en": "The rubric mark"
+   },
+   "que": {
+    "es": "Todo en «logrado» da 3,75; todo en «sobresaliente», 5; un criterio sin evidencia cuenta cero.",
+    "en": "Everything “achieved” gives 3.75; everything “outstanding”, 5; a criterion without evidence counts zero."
+   },
+   "referencia": {
+    "es": "Fórmula y ejemplo del programa: nota = 5 × Σ (peso × nivel) / 4.",
+    "en": "Formula and example in the program: mark = 5 × Σ (weight × level) / 4."
+   },
+   "porque": {
+    "es": "El estudiante puede calcular su nota antes de entregar.",
+    "en": "Students can calculate their mark before handing in."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Contenido del curso",
+    "en": "Course content"
+   },
+   "titulo": {
+    "es": "Cada semana está completa",
+    "en": "Every week is complete"
+   },
+   "que": {
+    "es": "De cinco a ocho pasos, ocho ejercicios con al menos cuatro tipos distintos, laboratorio, criterio, obra y lectura mínima.",
+    "en": "Five to eight steps, eight exercises of at least four different kinds, lab, criterion, work and minimum reading."
+   },
+   "referencia": {
+    "es": "Contrato del curso (Temario DS) y ajuste a ocho ejercicios.",
+    "en": "Course contract (DS syllabus) and adjustment to eight exercises."
+   },
+   "porque": {
+    "es": "Una semana con huecos se nota cuando ya es tarde.",
+    "en": "A week with gaps is noticed when it is too late."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Contenido del curso",
+    "en": "Course content"
+   },
+   "titulo": {
+    "es": "Todo ejercicio se puede resolver, y ninguno viene resuelto",
+    "en": "Every exercise can be solved, and none comes solved"
+   },
+   "que": {
+    "es": "En los 128 ejercicios, la solución guardada aprueba y el estado inicial no.",
+    "en": "In all 128 exercises, the stored solution passes and the initial state does not."
+   },
+   "referencia": {
+    "es": "El mismo evaluador que usa la página.",
+    "en": "The same evaluator the page uses."
+   },
+   "porque": {
+    "es": "Un ejercicio imposible castiga; uno que ya está bien no enseña.",
+    "en": "An impossible exercise punishes; one that is already right teaches nothing."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Contenido del curso",
+    "en": "Course content"
+   },
+   "titulo": {
+    "es": "Interpretar distinto nunca es un error",
+    "en": "Interpreting differently is never an error"
+   },
+   "que": {
+    "es": "Los ejercicios de evidencia aceptan dos lecturas opuestas si citan un momento y separan lo oído de lo entendido, y muestran al menos dos lecturas de otras personas.",
+    "en": "Evidence exercises accept two opposite readings if they quote a moment and separate what was heard from what was understood, and they show at least two readings by other people."
+   },
+   "referencia": {
+    "es": "Regla del programa: se evalúa la evidencia, no la interpretación.",
+    "en": "Program rule: evidence is assessed, not interpretation."
+   },
+   "porque": {
+    "es": "Un curso de escucha que corrige lo que alguien sintió enseña a callar.",
+    "en": "A listening course that corrects what someone felt teaches silence."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Contenido del curso",
+    "en": "Course content"
+   },
+   "titulo": {
+    "es": "Los dos idiomas están completos",
+    "en": "Both languages are complete"
+   },
+   "que": {
+    "es": "Ningún texto queda vacío, ni igual en los dos idiomas cuando es una frase larga.",
+    "en": "No text is left empty, nor identical in both languages when it is a long sentence."
+   },
+   "referencia": {
+    "es": "Comparación de cada par español-inglés del contenido.",
+    "en": "Comparison of every Spanish-English pair in the content."
+   },
+   "porque": {
+    "es": "El curso se ofrece en los dos idiomas, no en uno y medio.",
+    "en": "The course is offered in both languages, not one and a half."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Contenido del curso",
+    "en": "Course content"
+   },
+   "titulo": {
+    "es": "Glosario",
+    "en": "Glossary"
+   },
+   "que": {
+    "es": "Al menos 90 términos, sin repetidos, con definición breve en los dos idiomas.",
+    "en": "At least 90 terms, without repeats, with a brief definition in both languages."
+   },
+   "referencia": {
+    "es": "Encargo del curso.",
+    "en": "Course brief."
+   },
+   "porque": {
+    "es": "El oficio se ejerce en dos idiomas.",
+    "en": "The craft is practiced in two languages."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Contenido del curso",
+    "en": "Course content"
+   },
+   "titulo": {
+    "es": "Trece laboratorios, todos con semana",
+    "en": "Thirteen labs, all with a week"
+   },
+   "que": {
+    "es": "Los trece laboratorios del contrato existen, se usan en alguna semana y se llaman igual en todas partes.",
+    "en": "The contract's thirteen labs exist, are used in some week and have the same name everywhere."
+   },
+   "referencia": {
+    "es": "Temario DS, sección 9.",
+    "en": "DS syllabus, section 9."
+   },
+   "porque": {
+    "es": "Un laboratorio sin semana es un adorno.",
+    "en": "A lab without a week is an ornament."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Contenido del curso",
+    "en": "Course content"
+   },
+   "titulo": {
+    "es": "Los momentos de las escenas",
+    "en": "Scene timings"
+   },
+   "que": {
+    "es": "Los tiempos que usa la web coinciden, a menos de un cuadro, con los que exportó Blender.",
+    "en": "The timings used by the site match, within less than one frame, those exported by Blender."
+   },
+   "referencia": {
+    "es": "Archivo JSON de cada escena ya terminada.",
+    "en": "JSON file of each finished scene."
+   },
+   "porque": {
+    "es": "La Mesa de foley mide milisegundos contra estos números.",
+    "en": "The Foley table measures milliseconds against these numbers."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Contenido del curso",
+    "en": "Course content"
+   },
+   "titulo": {
+    "es": "Ningún material supera el nivel seguro",
+    "en": "No material exceeds the safe level"
+   },
+   "que": {
+    "es": "Ningún audio pasa de −1 dBTP; ninguna banda completa pasa de −18 LUFS, y ninguna capa suelta, de −15.",
+    "en": "No audio exceeds −1 dBTP; no complete track exceeds −18 LUFS, and no separate layer exceeds −15."
+   },
+   "referencia": {
+    "es": "Medido con ffmpeg (filtro ebur128) al convertir los archivos.",
+    "en": "Measured with ffmpeg (ebur128 filter) when converting the files."
+   },
+   "porque": {
+    "es": "Nadie debería quitarse los audífonos de golpe.",
+    "en": "Nobody should have to tear off their headphones."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Contenido del curso",
+    "en": "Course content"
+   },
+   "titulo": {
+    "es": "Navegadores antiguos",
+    "en": "Older browsers"
+   },
+   "que": {
+    "es": "El código no usa expresiones regulares con búsqueda hacia atrás.",
+    "en": "The code does not use lookbehind regular expressions."
+   },
+   "referencia": {
+    "es": "Safari anterior a 16.4 no las entiende y deja la página en blanco.",
+    "en": "Safari before 16.4 does not understand them and leaves a blank page."
+   },
+   "porque": {
+    "es": "Un teléfono viejo también es un aula.",
+    "en": "An old phone is a classroom too."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Contenido del curso",
+    "en": "Course content"
+   },
+   "titulo": {
+    "es": "Los modelos no devuelven valores inválidos",
+    "en": "Models return no invalid values"
+   },
+   "que": {
+    "es": "Cada modelo de los ejercicios de ajuste da números en las cuatro esquinas de sus controles.",
+    "en": "Each model in the adjustment exercises gives numbers at the corners of its controls."
+   },
+   "referencia": {
+    "es": "Recorrido de mínimos y máximos.",
+    "en": "Sweep of minimums and maximums."
+   },
+   "porque": {
+    "es": "Mover un control hasta el tope no debería romper nada.",
+    "en": "Moving a control to its limit should not break anything."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Interfaz, privacidad e informes",
+    "en": "Interface, privacy and reports"
+   },
+   "titulo": {
+    "es": "Contraste de los colores",
+    "en": "Color contrast"
+   },
+   "que": {
+    "es": "Cada color de texto alcanza 4,5:1 sobre los tres fondos, y el texto oscuro sobre cobre también.",
+    "en": "Every text color reaches 4.5:1 on the three backgrounds, and dark text on copper does too."
+   },
+   "referencia": {
+    "es": "Fórmula de contraste de WCAG 2.2.",
+    "en": "WCAG 2.2 contrast formula."
+   },
+   "porque": {
+    "es": "Una página oscura se vuelve ilegible muy rápido.",
+    "en": "A dark page becomes unreadable very quickly."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Interfaz, privacidad e informes",
+    "en": "Interface, privacy and reports"
+   },
+   "titulo": {
+    "es": "El informe va y vuelve",
+    "en": "The report goes and returns"
+   },
+   "que": {
+    "es": "Lo que exporta el estudiante lo lee el tablero sin cambios; si alguien edita el archivo, se nota; y un archivo ajeno se rechaza.",
+    "en": "What the student exports is read by the dashboard unchanged; if someone edits the file, it shows; and an unrelated file is rejected."
+   },
+   "referencia": {
+    "es": "Huella calculada sobre el contenido.",
+    "en": "Fingerprint computed over the content."
+   },
+   "porque": {
+    "es": "El tutor necesita confiar en lo que abre.",
+    "en": "The tutor needs to trust what they open."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Interfaz, privacidad e informes",
+    "en": "Interface, privacy and reports"
+   },
+   "titulo": {
+    "es": "El informe no lleva lo que escribiste",
+    "en": "The report does not carry what you wrote"
+   },
+   "que": {
+    "es": "El archivo para el tutor cuenta las notas, pero no incluye su texto.",
+    "en": "The file for the tutor counts the notes but does not include their text."
+   },
+   "referencia": {
+    "es": "Búsqueda del texto privado dentro del archivo.",
+    "en": "Search for the private text inside the file."
+   },
+   "porque": {
+    "es": "Una nota de escucha puede ser íntima. Se comparte cuando su autor decide.",
+    "en": "A listening note can be intimate. It is shared when its author decides."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Interfaz, privacidad e informes",
+    "en": "Interface, privacy and reports"
+   },
+   "titulo": {
+    "es": "El tablero suma bien",
+    "en": "The dashboard adds up"
+   },
+   "que": {
+    "es": "Cuenta por semana, se queda con el informe más reciente de cada persona, señala los ejercicios atascados y exporta una tabla que abre en hoja de cálculo.",
+    "en": "It counts per week, keeps each person's latest report, points out stuck exercises and exports a table that opens in a spreadsheet."
+   },
+   "referencia": {
+    "es": "Grupo pequeño con resultados conocidos.",
+    "en": "Small group with known results."
+   },
+   "porque": {
+    "es": "De esta tabla sale lo que se repasa en el taller.",
+    "en": "What gets reviewed in the workshop comes out of this table."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Interfaz, privacidad e informes",
+    "en": "Interface, privacy and reports"
+   },
+   "titulo": {
+    "es": "El portafolio es seguro de abrir",
+    "en": "The portfolio is safe to open"
+   },
+   "que": {
+    "es": "Todo lo que escribió el estudiante aparece como texto: ninguna etiqueta se ejecuta.",
+    "en": "Everything the student wrote appears as text: no tag is executed."
+   },
+   "referencia": {
+    "es": "Nota que contiene una etiqueta de programa.",
+    "en": "Note containing a script tag."
+   },
+   "porque": {
+    "es": "El archivo se abre en el computador de otra persona.",
+    "en": "The file is opened on someone else's computer."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Interfaz, privacidad e informes",
+    "en": "Interface, privacy and reports"
+   },
+   "titulo": {
+    "es": "Nada sale del navegador",
+    "en": "Nothing leaves the browser"
+   },
+   "que": {
+    "es": "El código solo pide archivos del propio sitio: ni analítica, ni envíos, ni cookies.",
+    "en": "The code only requests files from the site itself: no analytics, no uploads, no cookies."
+   },
+   "referencia": {
+    "es": "Revisión del código fuente completo.",
+    "en": "Review of the full source code."
+   },
+   "porque": {
+    "es": "Los estudiantes cargan voces de personas reales.",
+    "en": "Students load the voices of real people."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Interfaz, privacidad e informes",
+    "en": "Interface, privacy and reports"
+   },
+   "titulo": {
+    "es": "Una razón, no una conexión",
+    "en": "A reason, not a connection"
+   },
+   "que": {
+    "es": "El Diseñador de mapeos pide una frase con «porque» y contenido; «el nivel mueve el tamaño» no basta.",
+    "en": "The Mapping designer asks for a sentence with “because” and substance; “level moves size” is not enough."
+   },
+   "referencia": {
+    "es": "Frases de ejemplo.",
+    "en": "Example sentences."
+   },
+   "porque": {
+    "es": "Es la diferencia entre un efecto y una idea.",
+    "en": "It is the difference between an effect and an idea."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Interfaz, privacidad e informes",
+    "en": "Interface, privacy and reports"
+   },
+   "titulo": {
+    "es": "Coma o punto",
+    "en": "Comma or point"
+   },
+   "que": {
+    "es": "«2,5», «2.5» y «−3» se entienden; un texto vacío no es cero.",
+    "en": "“2,5”, “2.5” and “−3” are understood; an empty text is not zero."
+   },
+   "referencia": {
+    "es": "Formas de escribir un decimal en Colombia y en inglés.",
+    "en": "Ways of writing a decimal in Colombia and in English."
+   },
+   "porque": {
+    "es": "Nadie debería fallar una cuenta por el teclado.",
+    "en": "Nobody should fail a calculation because of the keyboard."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Sonoridad y entrega",
+    "en": "Loudness and delivery"
+   },
+   "titulo": {
+    "es": "Tono de referencia",
+    "en": "Reference tone"
+   },
+   "que": {
+    "es": "Un tono estéreo de 1 kHz a −23 dBFS marca −23,0 LUFS, y a −33 dBFS marca −33,0.",
+    "en": "A 1 kHz stereo tone at −23 dBFS reads −23.0 LUFS, and at −33 dBFS reads −33.0."
+   },
+   "referencia": {
+    "es": "EBU Tech 3341, señales 1 y 2 (±0,1 LU).",
+    "en": "EBU Tech 3341, signals 1 and 2 (±0.1 LU)."
+   },
+   "porque": {
+    "es": "Es la regla con la que se mide la regla.",
+    "en": "It is the ruler that measures the ruler."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Sonoridad y entrega",
+    "en": "Loudness and delivery"
+   },
+   "titulo": {
+    "es": "Las partes calladas no bajan la cifra",
+    "en": "Quiet parts do not lower the figure"
+   },
+   "que": {
+    "es": "10 s a −36, 60 s a −23 y 10 s a −36 dBFS marcan −23,0 LUFS.",
+    "en": "10 s at −36, 60 s at −23 and 10 s at −36 dBFS read −23.0 LUFS."
+   },
+   "referencia": {
+    "es": "EBU Tech 3341, señal 3: compuerta relativa.",
+    "en": "EBU Tech 3341, signal 3: relative gate."
+   },
+   "porque": {
+    "es": "Sin compuerta, un silencio dramático obligaría a subir el resto.",
+    "en": "Without the gate, a dramatic silence would force the rest up."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Sonoridad y entrega",
+    "en": "Loudness and delivery"
+   },
+   "titulo": {
+    "es": "Rango de sonoridad",
+    "en": "Loudness range"
+   },
+   "que": {
+    "es": "20 s a −20 y 20 s a −30 dBFS dan 10 LU de rango.",
+    "en": "20 s at −20 and 20 s at −30 dBFS give a range of 10 LU."
+   },
+   "referencia": {
+    "es": "EBU Tech 3342, señal 1 (±1 LU).",
+    "en": "EBU Tech 3342, signal 1 (±1 LU)."
+   },
+   "porque": {
+    "es": "El rango dice si una escena respira.",
+    "en": "Range says whether a scene breathes."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Sonoridad y entrega",
+    "en": "Loudness and delivery"
+   },
+   "titulo": {
+    "es": "El pico que cae entre muestras",
+    "en": "The peak that falls between samples"
+   },
+   "que": {
+    "es": "Un tono de 12 kHz desfasado 45° tiene muestras a −9 dBFS, pero la onda llega a −6: el medidor marca −6.",
+    "en": "A 12 kHz tone with a 45° phase has samples at −9 dBFS, but the wave reaches −6: the meter reads −6."
+   },
+   "referencia": {
+    "es": "EBU Tech 3341, señales de pico real (+0,2 / −0,4 dB).",
+    "en": "EBU Tech 3341, true-peak signals (+0.2 / −0.4 dB)."
+   },
+   "porque": {
+    "es": "Ese pico invisible es el que distorsiona en el teléfono de quien escucha.",
+    "en": "That invisible peak is the one that distorts on the listener's phone."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Sonoridad y entrega",
+    "en": "Loudness and delivery"
+   },
+   "titulo": {
+    "es": "Contra otro medidor, con material del curso",
+    "en": "Against another meter, with course material"
+   },
+   "que": {
+    "es": "Cuatro bandas del curso, decodificadas de la web, coinciden a menos de 0,3 LU con lo que midió ffmpeg en el original.",
+    "en": "Four course tracks, decoded from the site, match ffmpeg's measurement of the original within 0.3 LU."
+   },
+   "referencia": {
+    "es": "Filtro ebur128 de ffmpeg, una implementación independiente.",
+    "en": "ffmpeg's ebur128 filter, an independent implementation."
+   },
+   "porque": {
+    "es": "Un tono de prueba no tiene silencios, golpes ni graves; una escena sí.",
+    "en": "A test tone has no silences, hits or lows; a scene does."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Sonoridad y entrega",
+    "en": "Loudness and delivery"
+   },
+   "titulo": {
+    "es": "Cumple o no cumple",
+    "en": "Passes or does not"
+   },
+   "que": {
+    "es": "−18,4 LUFS con −1,2 dBTP cumple la meta web; −16,5 no; −23,4 cumple la de difusión.",
+    "en": "−18.4 LUFS with −1.2 dBTP meets the web target; −16.5 does not; −23.4 meets broadcast."
+   },
+   "referencia": {
+    "es": "EBU R 128 (−23 ±0,5 LU) y meta del curso, −18 ±1.",
+    "en": "EBU R 128 (−23 ±0.5 LU) and the course target, −18 ±1."
+   },
+   "porque": {
+    "es": "La entrega de la semana 15 se decide con esta función.",
+    "en": "The week 15 delivery is decided by this function."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Sonoridad y entrega",
+    "en": "Loudness and delivery"
+   },
+   "titulo": {
+    "es": "Voz sobre fondo",
+    "en": "Voice over background"
+   },
+   "que": {
+    "es": "Si el fondo pierde 12 dB entre 1 y 4 kHz, la ventaja de la voz en esa zona sube lo que predice la fórmula del filtro (±0,5 dB), y más del triple que la total.",
+    "en": "If the background loses 12 dB between 1 and 4 kHz, the voice's advantage in that region rises by what the filter formula predicts (±0.5 dB), and over three times the overall one."
+   },
+   "referencia": {
+    "es": "Ruido con y sin una campana de ecualización conocida.",
+    "en": "Noise with and without a known EQ bell."
+   },
+   "porque": {
+    "es": "Abrir un hueco suele servir más que subir la voz.",
+    "en": "Opening a gap often helps more than raising the voice."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Estadística de las pruebas",
+    "en": "Statistics of the tests"
+   },
+   "titulo": {
+    "es": "Acertar por azar",
+    "en": "Getting it right by chance"
+   },
+   "que": {
+    "es": "15 aciertos de 20 tienen una probabilidad de 0,0207 si se responde al azar; hacen falta 15.",
+    "en": "15 correct out of 20 have a probability of 0.0207 when guessing; 15 are needed."
+   },
+   "referencia": {
+    "es": "Suma exacta de combinaciones con enteros: 21 700 / 1 048 576.",
+    "en": "Exact sum of integer combinations: 21,700 / 1,048,576."
+   },
+   "porque": {
+    "es": "Sin esto, «parece que se nota» cuenta como prueba.",
+    "en": "Without this, “it seems noticeable” counts as proof."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Estadística de las pruebas",
+    "en": "Statistics of the tests"
+   },
+   "titulo": {
+    "es": "Intervalo de una proporción",
+    "en": "Interval for a proportion"
+   },
+   "que": {
+    "es": "Con 15 de 20, el intervalo al 95 % va de 53,1 a 88,8 %.",
+    "en": "With 15 out of 20, the 95 % interval runs from 53.1 to 88.8 %."
+   },
+   "referencia": {
+    "es": "Intervalo de Wilson calculado a mano con z = 1,96.",
+    "en": "Wilson interval worked out by hand with z = 1.96."
+   },
+   "porque": {
+    "es": "Veinte ensayos dicen menos de lo que parece.",
+    "en": "Twenty trials say less than it seems."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Estadística de las pruebas",
+    "en": "Statistics of the tests"
+   },
+   "titulo": {
+    "es": "La curva recupera lo que se simuló",
+    "en": "The curve recovers what was simulated"
+   },
+   "que": {
+    "es": "Con un observador simulado (centro +35 ms, ancho 85 ms), el ajuste encuentra el centro a ±15 ms y el ancho a media altura (200 ms) a ±20 ms.",
+    "en": "With a simulated observer (center +35 ms, width 85 ms), the fit finds the center within ±15 ms and the width at half height (200 ms) within ±20 ms."
+   },
+   "referencia": {
+    "es": "Observador con respuestas al azar según una campana conocida, 780 ensayos.",
+    "en": "Observer answering at random following a known bell, 780 trials."
+   },
+   "porque": {
+    "es": "Si el ajuste falla con datos conocidos, tampoco dice nada de los tuyos.",
+    "en": "If the fit fails on known data, it says nothing about yours."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Estadística de las pruebas",
+    "en": "Statistics of the tests"
+   },
+   "titulo": {
+    "es": "Responder siempre lo mismo no da una ventana",
+    "en": "Always answering the same gives no window"
+   },
+   "que": {
+    "es": "Si alguien responde «sí» a todo, el ajuste se declara no válido.",
+    "en": "If someone answers “yes” to everything, the fit declares itself invalid."
+   },
+   "referencia": {
+    "es": "Caso límite: no hay información sobre el tiempo.",
+    "en": "Edge case: there is no information about timing."
+   },
+   "porque": {
+    "es": "Un número inventado es peor que ninguno.",
+    "en": "An invented number is worse than none."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Audio y espacio",
+    "en": "Audio and space"
+   },
+   "titulo": {
+    "es": "La transformada, contra la definición",
+    "en": "The transform, against its definition"
+   },
+   "que": {
+    "es": "La FFT rápida da lo mismo que sumar la definición término a término.",
+    "en": "The fast FFT gives the same as summing the definition term by term."
+   },
+   "referencia": {
+    "es": "Transformada discreta directa, 64 puntos.",
+    "en": "Direct discrete transform, 64 points."
+   },
+   "porque": {
+    "es": "De ella salen el espectro, el brillo y la congelación espectral.",
+    "en": "Spectrum, brightness and spectral freeze come out of it."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Audio y espacio",
+    "en": "Audio and space"
+   },
+   "titulo": {
+    "es": "El espectro en su sitio",
+    "en": "The spectrum in its place"
+   },
+   "que": {
+    "es": "Un tono de 1500 Hz aparece en la banda de 1500 Hz con su amplitud.",
+    "en": "A 1500 Hz tone appears in the 1500 Hz bin with its amplitude."
+   },
+   "referencia": {
+    "es": "Tono generado con frecuencia y amplitud conocidas.",
+    "en": "Tone generated with known frequency and amplitude."
+   },
+   "porque": {
+    "es": "Un espectrograma corrido engaña con mucha autoridad.",
+    "en": "A shifted spectrogram misleads with great authority."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Audio y espacio",
+    "en": "Audio and space"
+   },
+   "titulo": {
+    "es": "Filtros",
+    "en": "Filters"
+   },
+   "que": {
+    "es": "Un pasabajos de 1 kHz atenúa 3 dB en 1 kHz, y lo medido con un tono coincide con la fórmula.",
+    "en": "A 1 kHz low-pass attenuates 3 dB at 1 kHz, and what is measured with a tone matches the formula."
+   },
+   "referencia": {
+    "es": "Definición de Butterworth y respuesta |H(f)| de los coeficientes.",
+    "en": "Butterworth definition and |H(f)| response of the coefficients."
+   },
+   "porque": {
+    "es": "El estudiante compara curvas: la teórica y la medida tienen que ser la misma.",
+    "en": "Students compare curves: theory and measurement must be the same."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Audio y espacio",
+    "en": "Audio and space"
+   },
+   "titulo": {
+    "es": "Desarmar y volver a armar",
+    "en": "Taking apart and putting back together"
+   },
+   "que": {
+    "es": "Pasar un sonido al espectro y de vuelta, sin tocarlo, deja un error menor de −100 dB.",
+    "en": "Taking a sound to the spectrum and back, untouched, leaves an error below −100 dB."
+   },
+   "referencia": {
+    "es": "Comparación muestra a muestra con el original.",
+    "en": "Sample-by-sample comparison with the original."
+   },
+   "porque": {
+    "es": "Así se sabe que lo que cambia lo cambiaste tú.",
+    "en": "That way you know that what changes was changed by you."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Audio y espacio",
+    "en": "Audio and space"
+   },
+   "titulo": {
+    "es": "Tiempo de reverberación",
+    "en": "Reverberation time"
+   },
+   "que": {
+    "es": "Con una caída exponencial de 0,5, 1 y 2 s, la medida acierta a ±5 %.",
+    "en": "With an exponential decay of 0.5, 1 and 2 s, the measurement is right within ±5 %."
+   },
+   "referencia": {
+    "es": "Ruido con una caída exacta de 60 dB en el tiempo pedido.",
+    "en": "Noise with an exact 60 dB decay in the requested time."
+   },
+   "porque": {
+    "es": "Es la cifra con la que se describe una sala.",
+    "en": "It is the figure used to describe a room."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Audio y espacio",
+    "en": "Audio and space"
+   },
+   "titulo": {
+    "es": "Directo contra reverberado",
+    "en": "Direct against reverberant"
+   },
+   "que": {
+    "es": "Un impulso seguido de una cola con una décima de su energía da +10 dB.",
+    "en": "An impulse followed by a tail with one tenth of its energy gives +10 dB."
+   },
+   "referencia": {
+    "es": "Energías puestas a mano.",
+    "en": "Energies set by hand."
+   },
+   "porque": {
+    "es": "De ahí sale la sensación de cercanía.",
+    "en": "The sense of closeness comes from it."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Audio y espacio",
+    "en": "Audio and space"
+   },
+   "titulo": {
+    "es": "Inteligibilidad",
+    "en": "Intelligibility"
+   },
+   "que": {
+    "es": "En salas con caída exponencial, el STI medido coincide a ±0,04 con el que da la fórmula, y con ruido igual de fuerte que la voz vale 0,5.",
+    "en": "In rooms with exponential decay, measured STI matches the formula within ±0.04, and with noise as loud as the voice it is 0.5."
+   },
+   "referencia": {
+    "es": "Función de transferencia de modulación m(F) = 1 / √(1 + (2πF·T/13,8)²), calculada aparte.",
+    "en": "Modulation transfer function m(F) = 1 / √(1 + (2πF·T/13.8)²), computed separately."
+   },
+   "porque": {
+    "es": "Con este número decides si una frase se entiende al otro lado de la puerta.",
+    "en": "With this number you decide whether a sentence is understood on the other side of the door."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Audio y espacio",
+    "en": "Audio and space"
+   },
+   "titulo": {
+    "es": "Girar el campo",
+    "en": "Rotating the field"
+   },
+   "que": {
+    "es": "Un sonido a 60° con la cabeza girada 60° queda al frente, y la dirección decodificada coincide en todo el círculo.",
+    "en": "A sound at 60° with the head turned 60° ends up in front, and the decoded direction matches all around the circle."
+   },
+   "referencia": {
+    "es": "Vector de velocidad de Gerzon sobre cuatro altavoces.",
+    "en": "Gerzon velocity vector over four loudspeakers."
+   },
+   "porque": {
+    "es": "Si el giro va al revés, el mundo se mueve con la cabeza.",
+    "en": "If rotation goes the wrong way, the world moves with the head."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Audio y espacio",
+    "en": "Audio and space"
+   },
+   "titulo": {
+    "es": "Retardo entre oídos",
+    "en": "Delay between ears"
+   },
+   "que": {
+    "es": "A 90° el sonido llega al oído lejano unos 0,66 ms después; al frente, a la vez.",
+    "en": "At 90° sound reaches the far ear about 0.66 ms later; in front, at the same time."
+   },
+   "referencia": {
+    "es": "Modelo de Woodworth, cabeza de 8,75 cm: (r/c)(θ + sen θ).",
+    "en": "Woodworth model, 8.75 cm head: (r/c)(θ + sin θ)."
+   },
+   "porque": {
+    "es": "El oído usa diferencias menores que una milésima de segundo.",
+    "en": "The ear uses differences smaller than a thousandth of a second."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Mapeo, montaje y azar",
+    "en": "Mapping, editing and chance"
+   },
+   "titulo": {
+    "es": "El error de un montaje",
+    "en": "The error of an edit"
+   },
+   "que": {
+    "es": "Cada sonido se compara con su suceso más cercano, el adelanto es negativo, y un mismo sonido no cuenta dos veces.",
+    "en": "Each sound is compared with its nearest event, early is negative, and one sound does not count twice."
+   },
+   "referencia": {
+    "es": "Casos con respuesta conocida.",
+    "en": "Cases with a known answer."
+   },
+   "porque": {
+    "es": "Es la nota de sincronía que ve el estudiante en la Mesa de foley.",
+    "en": "It is the sync score students see on the Foley table."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Mapeo, montaje y azar",
+    "en": "Mapping, editing and chance"
+   },
+   "titulo": {
+    "es": "Tolerancia de sincronía",
+    "en": "Sync tolerance"
+   },
+   "que": {
+    "es": "Se acepta un adelanto de 40 ms y un retraso de 60; 41 y 61 ya no.",
+    "en": "An early sound of 40 ms and a late one of 60 are accepted; 41 and 61 are not."
+   },
+   "referencia": {
+    "es": "EBU R 37.",
+    "en": "EBU R 37."
+   },
+   "porque": {
+    "es": "En la naturaleza el sonido nunca llega antes: por eso se perdona menos.",
+    "en": "In nature sound never arrives first: that is why it is forgiven less."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Mapeo, montaje y azar",
+    "en": "Mapping, editing and chance"
+   },
+   "titulo": {
+    "es": "El control sigue al sonido, y el barajado no",
+    "en": "The control follows the sound, and the shuffled one does not"
+   },
+   "que": {
+    "es": "El control real se parece al nivel medido (correlación > 0,8); el barajado conserva exactamente los mismos valores, pero se parece mucho menos.",
+    "en": "The real control resembles the measured level (correlation > 0.8); the shuffled one keeps exactly the same values but resembles it far less."
+   },
+   "referencia": {
+    "es": "Golpes a intervalos irregulares; correlación de Pearson.",
+    "en": "Hits at irregular intervals; Pearson correlation."
+   },
+   "porque": {
+    "es": "La comparación solo es justa si lo único que cambia es la relación.",
+    "en": "The comparison is only fair if the relation is the only thing that changes."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Mapeo, montaje y azar",
+    "en": "Mapping, editing and chance"
+   },
+   "titulo": {
+    "es": "Los cinco rasgos dicen lo que prometen",
+    "en": "The five features say what they promise"
+   },
+   "que": {
+    "es": "Más fuerte sube el nivel, más agudo sube el brillo, una amplitud que tiembla a 70 Hz sube la rugosidad, y cinco golpes son cinco ataques.",
+    "en": "Louder raises level, higher raises brightness, an amplitude trembling at 70 Hz raises roughness, and five hits are five attacks."
+   },
+   "referencia": {
+    "es": "Señales hechas para cambiar una sola cosa.",
+    "en": "Signals built to change a single thing."
+   },
+   "porque": {
+    "es": "Si el rasgo mide otra cosa, el mapeo miente aunque se vea bien.",
+    "en": "If the feature measures something else, the mapping lies even if it looks good."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Mapeo, montaje y azar",
+    "en": "Mapping, editing and chance"
+   },
+   "titulo": {
+    "es": "Estados y azar",
+    "en": "States and chance"
+   },
+   "que": {
+    "es": "El tiempo calculado en cada estado cumple la ecuación de equilibrio y coincide con 200 000 pasos simulados a ±1,5 %.",
+    "en": "The calculated time in each state satisfies the balance equation and matches 200,000 simulated steps within ±1.5 %."
+   },
+   "referencia": {
+    "es": "π = πP, y simulación con semilla.",
+    "en": "π = πP, and simulation with a seed."
+   },
+   "porque": {
+    "es": "Permite decidir cuánto dura la calma sin escribir una partitura.",
+    "en": "It lets you decide how long calm lasts without writing a score."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Los laboratorios con el núcleo C++",
+    "en": "The labs with the C++ core"
+   },
+   "titulo": {
+    "es": "Las fichas dicen los rangos verdaderos",
+    "en": "The sheets state the true ranges"
+   },
+   "que": {
+    "es": "El número de controles y el valor inicial que muestra la página Plugins coinciden con los que publica el motor.",
+    "en": "The number of controls and the initial value shown on the Plug-ins page match those published by the engine."
+   },
+   "referencia": {
+    "es": "Tabla de parámetros dentro del WebAssembly.",
+    "en": "Parameter table inside the WebAssembly."
+   },
+   "porque": {
+    "es": "Un manual con otro rango hace perder una tarde.",
+    "en": "A manual with a different range wastes an afternoon."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Los laboratorios con el núcleo C++",
+    "en": "The labs with the C++ core"
+   },
+   "titulo": {
+    "es": "La curva medida es la curva calculada",
+    "en": "The measured curve is the calculated one"
+   },
+   "que": {
+    "es": "En 96 frecuencias, la respuesta medida con un impulso se aparta menos de 0,1 dB de la teórica.",
+    "en": "At 96 frequencies, the response measured with an impulse departs less than 0.1 dB from theory."
+   },
+   "referencia": {
+    "es": "Función de transferencia analítica de los filtros.",
+    "en": "Analytical transfer function of the filters."
+   },
+   "porque": {
+    "es": "El Banco de DSP superpone las dos líneas: deben ser una sola.",
+    "en": "The DSP bench overlays both lines: they must be one."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Los laboratorios con el núcleo C++",
+    "en": "The labs with the C++ core"
+   },
+   "titulo": {
+    "es": "La cremallera se oye y se mide",
+    "en": "The zipper can be heard and measured"
+   },
+   "que": {
+    "es": "Sin suavizado, la energía por encima de 4 kHz es al menos 20 dB mayor que con suavizado.",
+    "en": "Without smoothing, energy above 4 kHz is at least 20 dB higher than with smoothing."
+   },
+   "referencia": {
+    "es": "El mismo tono de 110 Hz con y sin suavizado, filtrado desde 4 kHz.",
+    "en": "The same 110 Hz tone with and without smoothing, filtered from 4 kHz."
+   },
+   "porque": {
+    "es": "Es la demostración central de la semana 12.",
+    "en": "It is the central demonstration of week 12."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Los laboratorios con el núcleo C++",
+    "en": "The labs with the C++ core"
+   },
+   "titulo": {
+    "es": "Cualquier tamaño de bloque",
+    "en": "Any block size"
+   },
+   "que": {
+    "es": "Bloques de 1, 64, 512 y 4096 muestras dan la misma salida, con diferencias menores de −90 dB.",
+    "en": "Blocks of 1, 64, 512 and 4096 samples give the same output, with differences below −90 dB."
+   },
+   "referencia": {
+    "es": "Salida con bloques de 256.",
+    "en": "Output with blocks of 256."
+   },
+   "porque": {
+    "es": "El plugin no elige el bloque: lo elige el programa que lo abre.",
+    "en": "The plug-in does not choose the block: the program that opens it does."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Los laboratorios con el núcleo C++",
+    "en": "The labs with the C++ core"
+   },
+   "titulo": {
+    "es": "Una muestra envenenada",
+    "en": "One poisoned sample"
+   },
+   "que": {
+    "es": "Sin limpieza, un solo NaN arruina más de 20 000 muestras; con limpieza, ninguna.",
+    "en": "Without cleaning, a single NaN ruins more than 20,000 samples; with cleaning, none."
+   },
+   "referencia": {
+    "es": "Conteo de muestras no finitas a la salida.",
+    "en": "Count of non-finite samples at the output."
+   },
+   "porque": {
+    "es": "En una función en vivo, la diferencia es entre un clic y el silencio.",
+    "en": "In a live show, it is the difference between a click and silence."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Los laboratorios con el núcleo C++",
+    "en": "The labs with the C++ core"
+   },
+   "titulo": {
+    "es": "Los tres puntos de escucha existen",
+    "en": "The three points of audition exist"
+   },
+   "que": {
+    "es": "Hay una posición conocida que cumple cada meta del laboratorio, y la posición inicial no las cumple todas.",
+    "en": "There is a known position that meets each of the lab's targets, and the initial position does not meet them all."
+   },
+   "referencia": {
+    "es": "Impulso por el mismo motor que se oye.",
+    "en": "Impulse through the same engine that is heard."
+   },
+   "porque": {
+    "es": "Una meta imposible enseña a rendirse.",
+    "en": "An impossible target teaches giving up."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Los laboratorios con el núcleo C++",
+    "en": "The labs with the C++ core"
+   },
+   "titulo": {
+    "es": "Alejarse se oye como en el aire",
+    "en": "Moving away sounds as in air"
+   },
+   "que": {
+    "es": "De 2 a 4 metros, sin sala, el sonido directo baja 6 dB (±0,6, por la absorción del aire).",
+    "en": "From 2 to 4 meters, without room, direct sound drops 6 dB (±0.6, due to air absorption)."
+   },
+   "referencia": {
+    "es": "Ley del inverso de la distancia.",
+    "en": "Inverse distance law."
+   },
+   "porque": {
+    "es": "Es la primera pista de distancia que usa el oído.",
+    "en": "It is the first distance cue the ear uses."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Los laboratorios con el núcleo C++",
+    "en": "The labs with the C++ core"
+   },
+   "titulo": {
+    "es": "Puntos, superficie y niebla",
+    "en": "Points, surface and mist"
+   },
+   "que": {
+    "es": "Con los ajustes de referencia, la nube cumple cada descriptor: silencios y solape medidos sobre la salida real.",
+    "en": "With the reference settings, the cloud meets each descriptor: silences and overlap measured on the actual output."
+   },
+   "referencia": {
+    "es": "Trozos de 5 ms por debajo del 10 % del nivel medio.",
+    "en": "5 ms chunks below 10 % of the mean level."
+   },
+   "porque": {
+    "es": "Las tres materias del laboratorio tienen que ser alcanzables con un mismo sonido.",
+    "en": "The lab's three materials must be reachable from a single sound."
+   },
+   "ok": true
+  }
+ ]
+}
