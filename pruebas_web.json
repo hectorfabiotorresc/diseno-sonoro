@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-15T20:30:40.459Z",
- "total": 56,
+ "fecha": "2026-12-15T23:08:24.750Z",
+ "total": 57,
  "fallos": 0,
  "pruebas": [
   {
@@ -184,6 +184,29 @@
    "porque": {
     "es": "El curso se ofrece en los dos idiomas, no en uno y medio.",
     "en": "The course is offered in both languages, not one and a half."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Contenido del curso",
+    "en": "Course content"
+   },
+   "titulo": {
+    "es": "Las guías prácticas se pueden seguir",
+    "en": "The practical guides can be followed"
+   },
+   "que": {
+    "es": "Cada guía tiene su video, sus descargas y ejercicios que se resuelven y no vienen resueltos; ninguno entra en la cuenta de los 128.",
+    "en": "Each guide has its video, its downloads and exercises that can be solved and do not come solved; none enters the count of 128."
+   },
+   "referencia": {
+    "es": "Carpeta 13_Guias_practicas y el mismo evaluador de las semanas.",
+    "en": "Folder 13_Guias_practicas and the same evaluator used in the weeks."
+   },
+   "porque": {
+    "es": "Una guía con un paso roto detiene a quien apenas empieza.",
+    "en": "A guide with a broken step stops whoever is just starting."
    },
    "ok": true
   },
