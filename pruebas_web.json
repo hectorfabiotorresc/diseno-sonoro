@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-15T23:08:24.750Z",
- "total": 57,
+ "fecha": "2026-12-16T13:03:01.371Z",
+ "total": 58,
  "fallos": 0,
  "pruebas": [
   {
@@ -207,6 +207,29 @@
    "porque": {
     "es": "Una guía con un paso roto detiene a quien apenas empieza.",
     "en": "A guide with a broken step stops whoever is just starting."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Contenido del curso",
+    "en": "Course content"
+   },
+   "titulo": {
+    "es": "Las descargas están completas",
+    "en": "The downloads are complete"
+   },
+   "que": {
+    "es": "Cada proyecto de TouchDesigner tiene su paquete, ningún archivo se repite, todos dicen cuánto pesan y no se ofrecen instaladores de plugins.",
+    "en": "Each TouchDesigner project has its package, no file is repeated, each one states its size and no plug-in installers are offered."
+   },
+   "referencia": {
+    "es": "Lista de archivos publicados del curso.",
+    "en": "The course's list of published files."
+   },
+   "porque": {
+    "es": "Un enlace roto o un peso oculto cuesta datos y tiempo.",
+    "en": "A broken link or a hidden size costs data and time."
    },
    "ok": true
   },
