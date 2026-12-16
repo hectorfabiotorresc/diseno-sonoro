@@ -1,5 +1,5 @@
 {
- "fecha": "2026-12-16T13:03:01.371Z",
+ "fecha": "2026-12-16T15:54:11.367Z",
  "total": 58,
  "fallos": 0,
  "pruebas": [
@@ -9,16 +9,16 @@
     "en": "Course content"
    },
    "titulo": {
-    "es": "Dieciséis semanas y 288 horas",
-    "en": "Sixteen weeks and 288 hours"
+    "es": "Dieciséis semanas y 192 horas",
+    "en": "Sixteen weeks and 192 hours"
    },
    "que": {
-    "es": "La ruta tiene 16 semanas, cada módulo suma 144 horas y el total es 64 + 80 + 144 = 288.",
-    "en": "The route has 16 weeks, each module adds up to 144 hours and the total is 64 + 80 + 144 = 288."
+    "es": "La ruta tiene 16 semanas, cada mitad suma 96 horas y el total es 32 + 64 + 96 = 192.",
+    "en": "The route has 16 weeks, each half adds up to 96 hours and the total is 32 + 64 + 96 = 192."
    },
    "referencia": {
-    "es": "Seis créditos de 48 horas (Programa académico).",
-    "en": "Six credits of 48 hours (Academic program)."
+    "es": "Cuatro créditos de 48 horas (Programa académico).",
+    "en": "Four credits of 48 hours (Academic program)."
    },
    "porque": {
     "es": "Si las horas no cuadran, el estudiante trabaja más de lo que se le reconoce.",
