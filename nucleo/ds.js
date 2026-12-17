@@ -1,6 +1,6 @@
-// Cargador del nucleo ds:: (modulo ES; sin dependencias). Sirve en la pagina, en un Worker, en Node y, recibiendo el
-// modulo ya compilado, dentro de un AudioWorklet. Documentacion: LEEME_API.md
-export const TIPOS = { umbral: 0, niebla: 1, punto: 2, espectral: 3 };
+// Cargador del núcleo ds:: (módulo ES; sin dependencias). Sirve en la página, en un Worker, en Node y, recibiendo el
+// módulo ya compilado, dentro de un AudioWorklet. Documentación: LEEME_API.md
+export const TIPOS = { umbral: 0, niebla: 1, punto: 2, espectral: 3, golpe: 4, ambiente: 5, paso: 6 };
 
 const imitarWasi = () => new Proxy({}, { get: (_, n) => (n === "proc_exit" ? () => { throw new Error("ds: proc_exit"); } : () => 0) });
 
@@ -13,7 +13,7 @@ export async function cargarModulo(fuente) {
   return WebAssembly.compile(await r.arrayBuffer());      // no exige el tipo MIME application/wasm
 }
 
-/** Sincrono: es lo que necesita el constructor de un AudioWorkletProcessor. */
+/** Síncrono: es lo que necesita el constructor de un AudioWorkletProcessor. */
 export function instanciar(modulo) {
   const importes = {};
   for (const i of WebAssembly.Module.imports(modulo)) importes[i.module] ??= imitarWasi();
@@ -37,7 +37,7 @@ function leerTexto(e, p) {                                  // AudioWorkletGloba
 export function tabla(e, tipo) { return JSON.parse(leerTexto(e, e.ds_tabla(TIPOS[tipo] ?? tipo))); }
 
 export class Motor {
-  /** @param e lo que devuelve instanciar() @param tipo "umbral" | "niebla" | "punto" | "espectral" */
+  /** @param e lo que devuelve instanciar() @param tipo "umbral" | "niebla" | "punto" | "espectral" | "golpe" | "ambiente" | "paso" */
   constructor(e, tipo, fs = 48000, bloque = 128) {
     this.e = e; this.tipo = tipo;
     this.h = e.ds_crear(TIPOS[tipo] ?? -1);
@@ -57,10 +57,16 @@ export class Motor {
   medida(id) { return this.e.ds_medida(this.h, this.indiceMedida[id]); }
   medidas() { const o = {}; for (const m of this.tabla.medidas) o[m] = this.medida(m); return o; }
   latencia() { return this.e.ds_latencia(this.h); }
-  /** Didactico: opcion "suavizado" o "limpieza"; si = false la apaga. */
+  /** Didáctico: opción "suavizado" o "limpieza"; si = false la apaga. */
   opcion(nombre, si) { this.e.ds_opcion(this.h, nombre === "suavizado" ? 0 : 1, si ? 1 : 0); }
   respuesta(f) { return this.e.ds_respuesta(this.h, f, this.fs); }
   reiniciar() { this.e.ds_reiniciar(this.h); }
+  /** Golpe: en la próxima muestra. fuerza 0-1; nota MIDI (60 = el objeto tal como está). */
+  golpear(fuerza, nota = 60) { this.e.ds_golpear(this.h, fuerza, nota); }
+  /** Paso: segundo de la línea de tiempo en la próxima muestra. */
+  tiempo(segundos, corre = true) { this.e.ds_tiempo(this.h, segundos, corre ? 1 : 0); }
+  /** Paso con guia = 2: x 0-1 a lo ancho del cuadro; y 0 cerca, 1 lejos. */
+  lugar(x, y = 0) { this.e.ds_lugar(this.h, x, y); }
   /** Procesa n <= bloque muestras. sl/sr pueden ser el mismo arreglo que el/er. er/sr nulos = mono. */
   procesar(el, er, sl, sr, n = el.length) {
     this.vistas(false);
@@ -71,7 +77,7 @@ export class Motor {
     sl.set(n === this.bloque ? this.L : this.L.subarray(0, n));
     if (sr) sr.set(er ? (n === this.bloque ? this.R : this.R.subarray(0, n)) : (n === this.bloque ? this.L : this.L.subarray(0, n)));
   }
-  /** Niebla: [{retrasoMs, pan, duracionMs, tono, amplitud}] de los granos nacidos desde la ultima llamada. */
+  /** Niebla: [{retrasoMs, pan, duracionMs, tono, amplitud}] de los granos nacidos desde la última llamada. */
   granos() {
     const n = this.e.ds_granos(this.h), v = new Float32Array(this.e.memory.buffer, this.e.ds_lote(this.h), n * 5), s = [];
     for (let i = 0; i < n; i++) s.push({ retrasoMs: v[5 * i], pan: v[5 * i + 1], duracionMs: v[5 * i + 2], tono: v[5 * i + 3], amplitud: v[5 * i + 4] });
@@ -80,7 +86,7 @@ export class Motor {
   destruir() { if (this.h) this.e.ds_destruir(this.h); this.h = 0; }
 }
 
-/** Fuera de linea: pasa un audio entero. automatizar(tSegundos, motor) se llama antes de cada bloque (opcional). */
+/** Fuera de línea: pasa un audio entero. automatizar(tSegundos, motor) se llama antes de cada bloque (opcional). */
 export function procesarEntero(e, tipo, { fs, izquierda, derecha = null, parametros = {}, bloque = 256, colaSeg = 0, automatizar = null }) {
   const m = new Motor(e, tipo, fs, bloque);
   for (const [k, v] of Object.entries(parametros)) m.fijar(k, v);

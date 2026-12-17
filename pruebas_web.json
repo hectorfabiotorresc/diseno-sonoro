@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-16T15:54:11.367Z",
- "total": 58,
+ "fecha": "2026-12-17T06:10:27.548Z",
+ "total": 59,
  "fallos": 0,
  "pruebas": [
   {
@@ -368,6 +368,29 @@
    "porque": {
     "es": "Mover un control hasta el tope no debería romper nada.",
     "en": "Moving a control to its limit should not break anything."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Contenido del curso",
+    "en": "Course content"
+   },
+   "titulo": {
+    "es": "Los libros base están en cada semana",
+    "en": "The core books are in every week"
+   },
+   "que": {
+    "es": "Las 16 semanas tienen idea, ejercicio y lectura de los libros base; cada lectura cita a Chion (1999) o al manual de Berklee con capítulo o página; las siete afirmaciones y las técnicas remiten a semanas que existen, y entre todas cubren las 16.",
+    "en": "All 16 weeks have an idea, an exercise and a reading from the core books; each reading cites Chion (1999) or the Berklee handbook with chapter or page; the seven claims and the techniques point to weeks that exist, and together they cover all 16."
+   },
+   "referencia": {
+    "es": "Pedido del profesor (17-12-2026) y 02_Diseno_del_curso/Libros_base_Chion_y_Berklee.md.",
+    "en": "The teacher's request (17-12-2026) and 02_Diseno_del_curso/Libros_base_Chion_y_Berklee.md."
+   },
+   "porque": {
+    "es": "Si una semana queda sin los libros, la manera de entender el sonido deja de verse en el curso.",
+    "en": "If a week loses the books, the course's way of understanding sound stops showing."
    },
    "ok": true
   },
