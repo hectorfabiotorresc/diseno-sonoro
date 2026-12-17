@@ -1,6 +1,6 @@
 {
- "fecha": "2026-12-17T06:27:27.890Z",
- "total": 59,
+ "fecha": "2026-12-17T13:37:50.508Z",
+ "total": 60,
  "fallos": 0,
  "pruebas": [
   {
@@ -391,6 +391,29 @@
    "porque": {
     "es": "Si una semana queda sin los libros, la manera de entender el sonido deja de verse en el curso.",
     "en": "If a week loses the books, the course's way of understanding sound stops showing."
+   },
+   "ok": true
+  },
+  {
+   "grupo": {
+    "es": "Contenido del curso",
+    "en": "Course content"
+   },
+   "titulo": {
+    "es": "Los talleres por programa están completos",
+    "en": "The workshops by program are complete"
+   },
+   "que": {
+    "es": "Cada taller tiene al menos tres pasos con qué hacer, qué debe pasar y qué hacer si no pasa, en los dos idiomas; dice qué se probó; su audio de referencia existe; y cubre al menos diez semanas.",
+    "en": "Each workshop has at least three steps with what to do, what should happen and what to do if not, in both languages; it says what was tested; its reference audio exists; and together they cover at least ten weeks."
+   },
+   "referencia": {
+    "es": "Encargo del profesor: más práctico, con Logic, Audacity, DaVinci Resolve, TouchDesigner e IanniX.",
+    "en": "Professor's brief: more practical, with Logic, Audacity, DaVinci Resolve, TouchDesigner and IanniX."
+   },
+   "porque": {
+    "es": "Un paso sin resultado esperado deja al estudiante solo cuando algo falla.",
+    "en": "A step with no expected result leaves the student alone when something fails."
    },
    "ok": true
   },
